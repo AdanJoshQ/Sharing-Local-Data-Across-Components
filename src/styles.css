@@ -1,0 +1,67 @@
+:root {
+  --bg-dark: #0a1110; /* Dark background from reference */
+  --card-bg: #1a2321; /* Slightly lighter for sections */
+  --accent-mint: #4ade80; /* Primary green color */
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 2rem;
+}
+
+h2 {
+  color: var(--accent-mint);
+  border-bottom: 2px solid var(--accent-mint);
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+/* Table Styling matching the reference card design */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+th {
+  background-color: rgba(74, 222, 128, 0.1);
+  color: var(--accent-mint);
+  text-align: left;
+  padding: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+  color: var(--text-main);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--accent-mint), transparent);
+  margin: 4rem 0;
+}
